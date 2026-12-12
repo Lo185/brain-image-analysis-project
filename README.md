@@ -94,7 +94,8 @@ The objective is to compare single-modality and multimodal segmentation approach
 
 The deep learning component uses the Brain Tumor Segmentation (BraTS) dataset, a benchmark dataset for medical image segmentation research.
 
-Dataset information: [BraTS Challenge](https://www.med.upenn.edu/cbica/brats/)
+
+BraTS dataset information — registration required via Synapse
 
 ## Technologies and Frameworks
 
